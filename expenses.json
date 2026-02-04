@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Groceries",
+        "amount": 120.0,
+        "category": "Food"
+    },
+    {
+        "name": "Gas",
+        "amount": 40.0,
+        "category": "Travel"
+    },
+    {
+        "name": "Birthday Party",
+        "amount": 200.0,
+        "category": "Food"
+    }
+]
